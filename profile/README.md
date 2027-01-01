@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+<p align="center"><a href="https://github.com/Neo-Desktop"><img src="https://raw.githubusercontent.com/Neo-Desktop/Neo-Desktop/main/brand/neo-desktop-tag.svg" alt="maintained by Neo-Desktop"></a></p>
+
 OpenPCOMM is a terminal emulator project for IBM 3270, IBM 5250 and VT hosts. The goal is
 to match the features of IBM Personal Communications. Work is at an early stage.
 

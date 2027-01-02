@@ -8,18 +8,20 @@
 <p align="center"><a href="https://github.com/Neo-Desktop"><img src="https://raw.githubusercontent.com/Neo-Desktop/Neo-Desktop/main/brand/neo-desktop-tag.svg" alt="maintained by Neo-Desktop"></a></p>
 
 OpenPCOMM is an open-source terminal emulator for IBM mainframes (3270),
-IBM i systems (5250), and Linux, UNIX and OpenVMS hosts (VT). The goal is to
-match the features of IBM Personal Communications.
+IBM i systems (5250), and Linux, UNIX and OpenVMS hosts (VT). It does
+the daily work of IBM Personal Communications, and it opens your profiles and
+macros.
 
 It operates on Windows, macOS, Linux and DOS, and in a web browser.
 
-**[Download the latest build](https://github.com/OpenPCOMM/PCOMM/releases/tag/latest-build)** ·
+**[Download version 1.0](https://github.com/OpenPCOMM/PCOMM/releases/latest)** ·
 **[Visit the website](https://openpcomm.github.io)** ·
-**[See the roadmap](https://github.com/OpenPCOMM/PCOMM/blob/main/docs/roadmap.md)**
+**[Move from IBM Personal Communications](https://github.com/OpenPCOMM/PCOMM/blob/main/docs/comparison.md)**
 
-There is no finished version yet. You can sign on to hosts, transfer files,
-print and use macros today. Tests on real Windows computers and with
-production hosts help us most.
+Version 1.0 is the first release. You can sign on to hosts, transfer files,
+print, use macros and control sessions from your own programs. It still needs
+tests on real Windows computers and with production hosts, so try your own work
+before you depend on it. [Tell us the result](https://github.com/OpenPCOMM/PCOMM/issues).
 
 | Repository | Contents |
 | --- | --- |
